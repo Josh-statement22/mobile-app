@@ -1,0 +1,129 @@
+.washgo {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 800.0px;
+  height: 1280px;
+  position: relative;
+}
+
+.washgo .rectangle {
+  position: absolute;
+  top: 366px;
+  left: -148px;
+  width: 600px;
+  height: 85px;
+  background-color: #1e712e;
+  border-radius: 24px;
+  transform: rotate(90deg);
+}
+
+.washgo .text-wrapper {
+  position: absolute;
+  top: 235px;
+  right: 244px;
+  width: 356px;
+  transform: rotate(90deg);
+  font-family: "Segoe UI-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.washgo .div {
+  position: absolute;
+  top: 371px;
+  right: -498px;
+  width: 356px;
+  transform: rotate(90deg);
+  font-family: "Segoe UI-Semibold", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.washgo .text-wrapper-2 {
+  position: absolute;
+  top: 168px;
+  right: 257px;
+  width: 489px;
+  transform: rotate(90deg);
+  font-family: "Segoe UI-Semibold", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.washgo .text-wrapper-3 {
+  position: absolute;
+  top: 365px;
+  right: 471px;
+  width: 356px;
+  transform: rotate(90deg);
+  font-family: "Segoe UI-Semibold", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.washgo .typcn-arrow-up {
+  position: absolute;
+  top: 483px;
+  left: 125px;
+  width: 56px;
+  height: 56px;
+  transform: rotate(180deg);
+  aspect-ratio: 1;
+}
+
+.washgo .vector {
+  position: absolute;
+  width: 41.67%;
+  height: 51.73%;
+  top: 28.30%;
+  left: 28.30%;
+  transform: rotate(-90deg);
+}
+
+.washgo .mynaui-globe {
+  position: absolute;
+  top: 719px;
+  left: 912px;
+  width: 92px;
+  height: 92px;
+  transform: rotate(90deg);
+  aspect-ratio: 1;
+}
+
+.washgo .img {
+  position: absolute;
+  width: 5.75%;
+  height: 3.20%;
+  top: 56.37%;
+  left: 149.56%;
+  transform: rotate(90deg);
+}
+
+.washgo .ellipse {
+  position: absolute;
+  top: 176px;
+  left: 508px;
+  width: 438px;
+  height: 437px;
+  transform: rotate(90deg);
+  object-fit: cover;
+}
